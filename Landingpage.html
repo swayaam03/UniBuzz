@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unibuzz: Stay Updated. Stay Connected.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Color theme customization for Tailwind */
+        :root {
+            --blue: #007bff;
+            --green: #28a745;
+        }
+        .bg-campus-blue { background-color: var(--blue); }
+        .text-campus-blue { color: var(--blue); }
+        .bg-campus-green { background-color: var(--green); }
+        .text-campus-green { color: var(--green); }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="fixed top-0 w-full z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-900">Unibuzz</a>
+            <a href="#" class="bg-blue-600 text-white font-semibold py-2 px-6 rounded-full hover:bg-blue-700 transition duration-300">
+                Login to Continue
+            </a>
+        </div>
+    </nav>
+
+    <header class="bg-gradient-to-br from-blue-600 to-green-500 text-white py-24 md:py-36 text-center">
+        <div class="container mx-auto px-4 md:px-6">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 animate-pulse">Unibuzz</h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90 font-light">Stay Updated. Stay Connected.</p>
+            <a href="#" class="inline-block bg-white text-blue-600 font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition duration-300">
+                Login to Continue
+            </a>
+        </div>
+    </header>
+
+    <section class="bg-white py-16 md:py-24">
+        <div class="container mx-auto px-4 md:px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Key Features at a Glance</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="p-6 bg-gray-100 rounded-xl shadow-md transform hover:scale-105 transition duration-300 fade-in">
+                    <div class="w-16 h-16 rounded-full bg-campus-blue text-white flex items-center justify-center mb-4">
+                        <i class="fas fa-newspaper text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2">Dynamic News Feed</h3>
+                    <p class="text-gray-600">Get real-time updates on campus news, important announcements, and student life.</p>
+                </div>
+
+                <div class="p-6 bg-gray-100 rounded-xl shadow-md transform hover:scale-105 transition duration-300 fade-in" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 rounded-full bg-campus-green text-white flex items-center justify-center mb-4">
+                        <i class="fas fa-calendar-alt text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2">Events & Workshops</h3>
+                    <p class="text-gray-600">Find and register for campus events, workshops, and social gatherings effortlessly.</p>
+                </div>
+
+                <div class="p-6 bg-gray-100 rounded-xl shadow-md transform hover:scale-105 transition duration-300 fade-in" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 rounded-full bg-campus-blue text-white flex items-center justify-center mb-4">
+                        <i class="fas fa-briefcase text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2">Jobs & Internships</h3>
+                    <p class="text-gray-600">Explore on-campus jobs, internship opportunities, and career fairs tailored for students.</p>
+                </div>
+
+                <div class="p-6 bg-gray-100 rounded-xl shadow-md transform hover:scale-105 transition duration-300 fade-in" style="transition-delay: 300ms;">
+                    <div class="w-16 h-16 rounded-full bg-campus-green text-white flex items-center justify-center mb-4">
+                        <i class="fas fa-users text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2">Club & Community Updates</h3>
+                    <p class="text-gray-600">Connect with student clubs and communities to stay updated on their latest activities.</p>
+                </div>
+
+                <div class="p-6 bg-gray-100 rounded-xl shadow-md transform hover:scale-105 transition duration-300 fade-in" style="transition-delay: 400ms;">
+                    <div class="w-16 h-16 rounded-full bg-campus-blue text-white flex items-center justify-center mb-4">
+                        <i class="fas fa-bell text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2">Real-time Notifications</h3>
+                    <p class="text-gray-600">Receive instant alerts for important news, event reminders, and personal messages.</p>
+                </div>
+
+                <div class="p-6 bg-gray-100 rounded-xl shadow-md transform hover:scale-105 transition duration-300 fade-in" style="transition-delay: 500ms;">
+                    <div class="w-16 h-16 rounded-full bg-campus-green text-white flex items-center justify-center mb-4">
+                        <i class="fas fa-globe text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2">Campus Map & Directory</h3>
+                    <p class="text-gray-600">Find your way around campus and locate faculty, staff, and student services easily.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-100 py-16 md:py-24 text-center">
+        <div class="container mx-auto px-4 md:px-6">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12">A Glimpse into Your Campus Hub</h2>
+            <div class="max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl fade-in" style="transition-delay: 600ms;">
+                <img src="https://placehold.co/1200x800/e2e8f0/64748b/svg?text=App+Interface+Screenshot" alt="Unibuzz App Interface" class="w-full h-auto object-cover transform transition duration-500 hover:scale-105">
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-gray-400 py-6">
+        <div class="container mx-auto px-4 md:px-6 text-center text-sm">
+            <p>&copy; 2024 Unibuzz. All rights reserved.</p>
+            <p class="mt-2">Powered by Contentstack | Built at Techsurf 2025</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
